@@ -28,3 +28,9 @@ dotnet add package Microsoft.NET.Test.Sdk
 
 # Run the tests
 dotnet test --filter "FullyQualifiedName~Tests.Test1" --logger "console;verbosity=detailed"
+
+# Code Agent:
+Outils → Options → Éditeur de texte
+Sous Appel, cliquez sur le menu déroulant Automatique lors de la modification et manuelle et choisissez l'option Manuelle
+Si la liste Prochaines suggestions de modification propose une option Désactivé ou Faible,
+vous pouvez aussi décocher Afficher les suggestions dans les commentaires si vous ne voulez pas d'aide dans vos commentaires)
